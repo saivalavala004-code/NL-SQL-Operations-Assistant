@@ -134,6 +134,8 @@ flowchart LR
 | SQL execution accuracy | Generated query returns the expected result |
 | Schema grounding rate | Only real tables and columns are referenced |
 | Unsafe query rejection | Write or invalid SQL is blocked |
+| RAG Retrieval Accuracy | Retrieved Context is correct or not|
+| System Prompt | System Prompt returns desired results or not |
 | p95 latency | Response time |
 
 ## Observability (proposed)
